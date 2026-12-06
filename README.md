@@ -35,9 +35,7 @@ Every project includes error handling, a human decision point and a setup guide.
 
 ### 🛠️ Tools
 
-**Automation and AI:** n8n · Make · OpenAI · ChatGPT · prompt engineering · Python basics · APIs and webhooks
-**Apps I connect:** Notion · Jira · Confluence · Google Sheets · Gmail
-**Localization:** Trados Studio · Phrase · Smartcat · Transifex
+**Automation and AI:** n8n · Make · ChatGPT · Claude ·Copilot · prompt engineering · Python basics · APIs and webhooks
 
 ### 🌍 Languages
 
