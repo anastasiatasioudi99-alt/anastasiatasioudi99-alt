@@ -2,7 +2,7 @@
 
 **Translator and localization specialist, now exploring AI agents and automations with n8n and Make.**
 
-I hold an MA in Translation Science and Technology from Saarland University and have worked in localization at Celonis and in translation at the European Commission. My work has always been about precision, consistency and good processes: terminology databases, style guides, translation lifecycles and testing new tools. Today I am applying that mindset to automation, building AI agents and workflows that take repetitive work off people's desks.
+I hold an MA in Translation Science and Technology from Saarland University and have worked in localization at Celonis and at the European Commission. My work has always been about precision, consistency and good processes. Today, I am applying that mindset to automation, building AI agents and workflows that take repetitive work off people's desks.
 
 I am currently training in **AI Agents & Automations at WBS Coding School**.
 
